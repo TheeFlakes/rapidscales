@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+
+@theme {
+	/* RAPIDSCALES brand colors */
+	--color-rapidscales-bg: #171d27;
+	--color-rapidscales-orange: #ff9900;
+	--color-rapidscales-input: #2d343f;
+	--color-rapidscales-placeholder: #8c9baa;
+}
